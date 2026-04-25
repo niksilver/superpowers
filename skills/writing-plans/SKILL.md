@@ -70,12 +70,12 @@ This structure informs the task decomposition. Each task should produce self-con
 - Modify: `exact/path/to/existing.py:123-145`
 - Test: `tests/exact/path/to/test.py`
 
-- [ ] **Step 1: Write the failing test**
+- [ ] **Step 1: Describe the failing test**
 
 ```python
 def test_specific_behavior():
-    result = function(input)
-    assert result == expected
+    # Comment describing how test works
+    # step by step, including what to expect
 ```
 
 - [ ] **Step 2: Run test to verify it fails**
@@ -83,11 +83,12 @@ def test_specific_behavior():
 Run: `pytest tests/path/test.py::test_name -v`
 Expected: FAIL with "function not defined"
 
-- [ ] **Step 3: Write minimal implementation**
+- [ ] **Step 3: Write a plan for minimal implementation**
 
 ```python
-def function(input):
-    return expected
+  - [ ] Create named function - specify the signatures and types
+  - [ ] Step by step
+  - [ ] etc
 ```
 
 - [ ] **Step 4: Run test to verify it passes**
@@ -108,14 +109,13 @@ git commit -m "feat: add specific feature"
 Every step must contain the actual content an engineer needs. These are **plan failures** — never write them:
 - "TBD", "TODO", "implement later", "fill in details"
 - "Add appropriate error handling" / "add validation" / "handle edge cases"
-- "Write tests for the above" (without actual test code)
+- "Write tests for the above" (without describing tests in detail)
 - "Similar to Task N" (repeat the code — the engineer may be reading tasks out of order)
-- Steps that describe what to do without showing how (code blocks required for code steps)
 - References to types, functions, or methods not defined in any task
 
 ## Remember
 - Exact file paths always
-- Complete code in every step — if a step changes code, show the code
+- Description of code in every step — if a step changes code, describe or show the code
 - Exact commands with expected output
 - DRY, YAGNI, TDD, frequent commits
 
