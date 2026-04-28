@@ -7,7 +7,9 @@ description: Use when you have a spec or requirements for a multi-step task, bef
 
 ## Overview
 
-Write comprehensive implementation plans assuming the engineer has zero context for our codebase and questionable taste. Document everything they need to know: which files to touch for each task, code, testing, docs they might need to check, how to test it. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.
+Write comprehensive implementation plans assuming the engineer has zero context for our codebase and questionable taste. Document everything they need to know: which files to touch for each task, step by step algorithms/process, testing, docs they might need to check, how to test it. Give them the whole plan as bite-sized tasks. DRY. YAGNI. TDD. Frequent commits.
+
+Do not write code in the implementation plan, unless it's very small snippets to demonstrate how to do obscure/unusual things.
 
 Assume they are a skilled developer, but know almost nothing about our toolset or problem domain. Assume they don't know good test design very well.
 
@@ -74,8 +76,8 @@ This structure informs the task decomposition. Each task should produce self-con
 
 ```python
 def test_specific_behavior():
-    # Comment describing how test works
-    # step by step, including what to expect
+    result = function(input)
+    assert result == expected
 ```
 
 - [ ] **Step 2: Run test to verify it fails**
@@ -85,11 +87,10 @@ Expected: FAIL with "function not defined"
 
 - [ ] **Step 3: Write a plan for minimal implementation**
 
-```python
   - [ ] Create named function - specify the signatures and types
-  - [ ] Step by step
+  - [ ] Step 1 of function
+  - [ ] Step 2 of function
   - [ ] etc
-```
 
 - [ ] **Step 4: Run test to verify it passes**
 
@@ -112,6 +113,7 @@ Every step must contain the actual content an engineer needs. These are **plan f
 - "Write tests for the above" (without describing tests in detail)
 - "Similar to Task N" (repeat the code — the engineer may be reading tasks out of order)
 - References to types, functions, or methods not defined in any task
+- Lots of code.
 
 ## Remember
 - Exact file paths always
