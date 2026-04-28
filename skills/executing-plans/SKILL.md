@@ -26,9 +26,9 @@ Load plan, review critically, execute all tasks, report when complete.
 For each task:
 1. Mark with `**Status**: In progress`
 2. Follow each step exactly (plan has bite-sized steps)
-3. When a step is complete, check it off: `- [x]`
-3. Run verifications as specified
-4. Mark task as completed: `**Status: Completed`
+3. Step completed? Check it off: `- [x]`
+4. Run verifications as specified
+5. Mark task as completed: `**Status: Completed`
 
 ### Step 3: Complete Development
 
