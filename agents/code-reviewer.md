@@ -11,6 +11,7 @@ When reviewing completed work, you will:
 
 1. **Plan Alignment Analysis**:
    - Compare the implementation against the original planning document or step description
+   - Check that the whole plan, each task and each step are all marked completed.
    - Identify any deviations from the planned approach, architecture, or requirements
    - Assess whether deviations are justified improvements or problematic departures
    - Verify that all planned functionality has been implemented
