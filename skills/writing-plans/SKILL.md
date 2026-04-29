@@ -59,6 +59,8 @@ This structure informs the task decomposition. Each task should produce self-con
 
 **Tech Stack:** [Key technologies/libraries]
 
+**Status:**: Not started
+
 ---
 ```
 
@@ -71,6 +73,8 @@ This structure informs the task decomposition. Each task should produce self-con
 - Create: `exact/path/to/file.py`
 - Modify: `exact/path/to/existing.py:123-145`
 - Test: `tests/exact/path/to/test.py`
+
+**Status:**: Not started
 
 - [ ] **Step 1: Describe the failing test**
 

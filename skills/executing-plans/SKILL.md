@@ -23,12 +23,14 @@ Load plan, review critically, execute all tasks, report when complete.
 
 ### Step 2: Execute Tasks
 
+Update plan status: `**Status**: In progress`
+
 For each task:
-1. Mark with `**Status**: In progress`
-2. Follow each step exactly (plan has bite-sized steps)
-3. Step completed? Check it off: `- [x]`
-4. Run verifications as specified
-5. Mark task as completed: `**Status: Completed`
+1. Update task status: `**Status**: In progress`
+2. Follow each step exactly (plan has bite-sized steps).
+   After each step, update step checkbox: `- [x]`
+3. Run verifications as specified
+4. Update task status: `**Status**: Complete`
 
 ### Step 3: Complete Development
 
@@ -36,7 +38,8 @@ After all tasks complete and verified:
 - Announce: "I'm using the finishing-a-development-branch skill to complete this work."
 - **REQUIRED SUB-SKILL:** Use superpowers:finishing-a-development-branch
 - Follow that skill to verify tests, present options, execute choice
-- Use `git mv` to move the completed to plan to `superpowers/plans/completed/` subfolder.
+- Update plan status: `**Status**: Complete`
+- `git mv PLANS_FOLDER/PLAN_NAME.md PLANS_FOLDER/completed/PLAN_NAME.md` - create the `completed` folder if needed.
 
 ## When to Stop and Ask for Help
 
